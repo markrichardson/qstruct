@@ -1538,7 +1538,7 @@ dev = [
     { name = "numpy", specifier = ">=2.4.6,<3.0" },
     { name = "pandas", specifier = ">=3.0.3,<3.2" },
     { name = "plotly", specifier = ">=6.7.0,<7.0" },
-    { name = "pytest", specifier = ">=8.0" },
+    { name = "pytest", specifier = ">=9.0" },
     { name = "pytest-benchmark", specifier = ">=5.3.1" },
     { name = "pytest-html", specifier = ">=4.1" },
     { name = "pytest-timeout", specifier = ">=2.3" },
@@ -1546,7 +1546,7 @@ dev = [
 ]
 test = [
     { name = "hypothesis", specifier = ">=6.98.0" },
-    { name = "pytest", specifier = ">=8.0" },
+    { name = "pytest", specifier = ">=9.0" },
     { name = "pytest-benchmark", specifier = ">=5.3.1" },
     { name = "pytest-html", specifier = ">=4.1" },
     { name = "pytest-timeout", specifier = ">=2.3" },
