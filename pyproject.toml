@@ -17,6 +17,7 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Intended Audience :: Developers",
     "Topic :: Software Development :: Build Tools",
 ]
@@ -64,6 +65,11 @@ build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/qstruct"]
+
+[tool.rhiza-task]
+# The scanner matches the GPL alternative in FreeType’s dual FTL/GPL notice.
+# Scope the exception to the reviewed Matplotlib wheel and recheck on upgrade.
+license-ignore-packages = ["matplotlib:3.11.2"]
 
 [tool.bumpversion]
 current_version = "0.8.16"
